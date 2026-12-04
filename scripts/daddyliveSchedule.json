@@ -1,5 +1,37 @@
 {
     "Friday 04th Dec 2026 - Schedule Time UK GMT": {
+        "PPV Events": [
+            {
+                "time": "15:00",
+                "event": "\ud83c\udfc1 2026 Snowbird Outlaw Nationals at Bradenton Motorsports Park",
+                "channels": [
+                    {
+                        "channel_name": "Floracing",
+                        "channel_id": "168"
+                    }
+                ]
+            },
+            {
+                "time": "15:30",
+                "event": "\ud83c\udfc1 2026 Snowball Derby at Five Flags Speedway",
+                "channels": [
+                    {
+                        "channel_name": "Floracing",
+                        "channel_id": "169"
+                    }
+                ]
+            },
+            {
+                "time": "20:00",
+                "event": "\ud83c\udfc1 2026 Eibach Gateway Dirt Nationals",
+                "channels": [
+                    {
+                        "channel_name": "Floracing",
+                        "channel_id": "170"
+                    }
+                ]
+            }
+        ],
         "Upcoming Events": [
             {
                 "time": "12:30",
@@ -546,6 +578,10 @@
                         "channel_id": "573"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
+                    },
+                    {
                         "channel_name": "Arena Sport 1x2 Serbia",
                         "channel_id": "612"
                     }
@@ -563,11 +599,35 @@
             },
             {
                 "time": "17:00",
+                "event": "\u26bd Cyprus 2nd League : Kitiou vs Doxa",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1209"
+                    }
+                ]
+            },
+            {
+                "time": "17:00",
+                "event": "\u26bd Poland Division 1 : Pogon Siedlce vs Legnica",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1208"
+                    }
+                ]
+            },
+            {
+                "time": "17:00",
                 "event": "\u26bd Poland Ekstraklasa : Wieczysta Krak\u00f3w \ud83c\uddf5\ud83c\uddf1 vs Korona Kielce \ud83c\uddf5\ud83c\uddf1",
                 "channels": [
                     {
                         "channel_name": "Canal+ Sport 3 Poland",
                         "channel_id": "259"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207"
                     },
                     {
                         "channel_name": "Arena Sport 3 Croatia",
@@ -586,6 +646,10 @@
                     {
                         "channel_name": "beIN Sports 1 Turkey",
                         "channel_id": "62"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206"
                     },
                     {
                         "channel_name": "beIN SPORTS USA",
@@ -2146,6 +2210,14 @@
                         "channel_id": "105"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
+                    },
+                    {
                         "channel_name": "Sky Sports+ UK",
                         "channel_id": "38"
                     },
@@ -2219,6 +2291,10 @@
                 "time": "11:30",
                 "event": "\ud83e\udd4b ACA 210 : Esengulov vs Shamilov",
                 "channels": [
+                    {
+                        "channel_name": "PPV events",
+                        "channel_id": "167"
+                    },
                     {
                         "channel_name": "\u041c\u0410\u0422\u0427! \u0411\u041e\u0415\u0426 Russia",
                         "channel_id": "395"
@@ -2520,6 +2596,10 @@
                     {
                         "channel_name": "GOLF Channel USA",
                         "channel_id": "318"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1212"
                     },
                     {
                         "channel_name": "Sky Sports Golf UK",
@@ -3060,6 +3140,10 @@
                     {
                         "channel_name": "Magenta Sport 318",
                         "channel_id": "21"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205"
                     },
                     {
                         "channel_name": "M+ Baloncesto 2 Spain",
@@ -3792,6 +3876,10 @@
                         "channel_id": "265"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1210"
+                    },
+                    {
                         "channel_name": "beIN Sports 3 France",
                         "channel_id": "118"
                     },
@@ -3820,6 +3908,10 @@
                     {
                         "channel_name": "TV2 Sport X Denmark",
                         "channel_id": "808"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1211"
                     },
                     {
                         "channel_name": "Arena Sport 2 Croatia",
@@ -3960,6 +4052,16 @@
         ],
         "Bundesliga Handball \ud83e\udd3e": [
             {
+                "time": "16:30",
+                "event": "\ud83e\udd3e Handball EHF Euro Women : Switzerland W vs North Macedonia W",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204"
+                    }
+                ]
+            },
+            {
                 "time": "18:00",
                 "event": "\ud83e\udd3e Handball-Bundesliga : Bietigheim-Metterzimmern \ud83c\udde9\ud83c\uddea vs Gummersbach \ud83c\udde9\ud83c\uddea",
                 "channels": [
@@ -4036,7 +4138,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "06:50",
+                "time": "16:35",
                 "event": "Russia KHL/MHL - KHL TV",
                 "channels": [
                     {
@@ -4046,7 +4148,7 @@
                 ]
             },
             {
-                "time": "06:50",
+                "time": "16:35",
                 "event": "Russia KHL/MHL - KHL Prime",
                 "channels": [
                     {
