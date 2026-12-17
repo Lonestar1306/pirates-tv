@@ -1,28 +1,12 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/nzo66/TV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="CBC.Sport.AZ" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 14:30 - Azerbaijan - Premier Liqa - Qarabağ vs Kapaz (CBC Sport AZ)
-https://cdnlivetv.tv/api/v1/channels/player/?name=CBC%20Sport%20AZ&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="KTV.Sport" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 15:45 - Kuwait - Kuwait Premier League - Al Arabi vs Al Salmiyah (KTV Sport)
-https://cdnlivetv.tv/api/v1/channels/player/?name=KTV%20Sport&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TV2.Sport.1.HD.NO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 17:00 - Norway Eliteserien - Kongsvinger vs HamKam (TV2 Sport 1 HD NO)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TV2%20Sport%201%20HD%20NO&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.TV.2.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/portugal/sport-tv-2-fhd-pt.webp",[Soccer] 2026-12-17 17:30 - Saudi Arabia - Pro League - Al Hilal vs Abha (Sport TV 2 FHD PT)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%202%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/movistar-liga-de-campeones-fhd.webp",[Soccer] 2026-12-17 17:30 - Saudi Arabia - Pro League - Al Hilal vs Abha (Movistar Liga de Campeones FHD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%20FHD&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Fox.Deportes.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 17:30 - Saudi Arabia - Pro League - Al Hilal vs Abha (Fox Deportes HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Deportes%20HD%20US&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Prima.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/romania/prima-sport-2-fhd-ro.webp",[Soccer] 2026-12-17 17:30 - Saudi Arabia - Pro League - Al Hilal vs Abha (Prima Sport 2 FHD RO)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Fox.Soccer.Plus.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 17:30 - Saudi Arabia - Pro League - Al Hilal vs Abha (Fox Soccer Plus HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Soccer%20Plus%20HD%20US&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="M4.Sport.FHD.HU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/hungary/m4-sport-fhd-hu.webp",[Soccer] 2026-12-17 17:30 - Hungary  NB I - MVFC Berettyoujfalu vs Nyirbatori SC (M4 Sport FHD HU)
-https://cdnlivetv.tv/api/v1/channels/player/?name=M4%20Sport%20FHD%20HU&code=hu&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="ESPN.1.ULTRA..HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/netherlands/espn-1-ultra-hd-nl.webp",[Soccer] 2026-12-17 17:45 - Netherlands - KNVB Beker - Excelsior '31 vs NEC (ESPN 1 ULTRA  HD NL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%201%20ULTRA%20%20HD%20NL&code=nl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="MatchTV.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/russia/matchtv-ru.webp",[Soccer] 2026-12-17 18:00 - Spain - Copa del Rey - Cádiz vs Sporting Gijón (MatchTV RU)
 https://cdnlivetv.tv/api/v1/channels/player/?name=MatchTV%20RU&code=ru&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sport.4.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/israel/sport-4-hd-il.webp",[Soccer] 2026-12-17 18:00 - Spain - Copa del Rey - Cádiz vs Sporting Gijón (Sport 4 HD IL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%204%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.1.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/portugal/sport-tv-1-fhd-pt.webp",[Soccer] 2026-12-17 19:00 - Taça de Portugal - União de Leiria vs Porto (Sport TV 1 FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%201%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="beIN.Sports.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-states/bein-sports-hd-us.webp",[Soccer] 2026-12-17 19:00 - Taça de Portugal - União de Leiria vs Porto (beIN Sports HD US)
 https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20HD%20US&code=us&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TVP.Sport.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/tvp-sport-fhd-pl.webp",[Soccer] 2026-12-17 19:00 - Taça de Portugal - União de Leiria vs Porto (TVP Sport FHD PL)
@@ -51,40 +35,40 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=TV3%20Max%20HD%20DK&code=dk&us
 https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%204%20HD%20BR&code=br&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Diema.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/bg/diema-sport-2-hd-bg.webp",[Soccer] 2026-12-17 20:00 - England - League Cup - Fleetwood Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Everton 󠁧󠁢󠁥󠁮󠁧󠁿 (Diema Sport 2 HD BG)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.3.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/israel/sport-3-hd-il.webp",[Soccer] 2026-12-17 20:00 - England - League Cup - Fleetwood Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Everton 󠁧󠁢󠁥󠁮󠁧󠁿 (Sport 3 HD IL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%203%20HD%20IL&code=il&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="VIP.beIN.SPORTS.9.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 20:00 - England - League Cup - Fleetwood Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Everton 󠁧󠁢󠁥󠁮󠁧󠁿 (VIP beIN SPORTS 9 FHD)
 https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%209%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.3.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/israel/sport-3-hd-il.webp",[Soccer] 2026-12-17 20:00 - England - League Cup - Fleetwood Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Everton 󠁧󠁢󠁥󠁮󠁧󠁿 (Sport 3 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%203%20HD%20IL&code=il&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sky.Sport.Austria.1.FHD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/austria/sky-sport-austria-1-fhd-at.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League -  vs  (Sky Sport Austria 1 FHD AT)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%201%20FHD%20AT&code=at&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.3.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/movistar-liga-de-campeones-3-fhd.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League -  vs  (Movistar Liga de Campeones 3 FHD)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%203%20FHD&code=de&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="M4.Sport.FHD.HU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/hungary/m4-sport-fhd-hu.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League -  vs  (M4 Sport FHD HU)
 https://cdnlivetv.tv/api/v1/channels/player/?name=M4%20Sport%20FHD%20HU&code=hu&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.4.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/netherlands/ziggo-sport-4-fhd-nl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League -  vs  (Ziggo Sport 4 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%204%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Canal+.Sport.360.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-sport-360-hd-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League -  vs  (Canal+ Sport 360 HD FR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%20360%20HD%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Magenta.Sport.1.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/greece/magenta-sport-1-hd-gr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League -  vs  (Magenta Sport 1 HD GR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%201%20HD%20GR&code=gr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sport.1.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/israel/sport-1-hd-il.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League -  vs  (Sport 1 HD IL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%201%20HD%20IL&code=il&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Ziggo.Sport.4.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/netherlands/ziggo-sport-4-fhd-nl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League -  vs  (Ziggo Sport 4 FHD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%204%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Canal+.Live.18.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-18-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Jablonec vs Iberia 1999 (Canal+ Live 18 FR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%2018%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.11.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-11-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - CSU Craiova vs København (Canal+ Live 11 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%2011%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.7" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/movistar-liga-de-campeones-7.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - CSU Craiova vs København (Movistar Liga de Campeones 7)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%207&code=de&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Digi.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/romania/digi-sport-1-fhd-ro.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - CSU Craiova vs København (Digi Sport 1 FHD RO)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Prima.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/romania/prima-sport-1-fhd-ro.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - CSU Craiova vs København (Prima Sport 1 FHD RO)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Canal+.Live.11.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-11-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - CSU Craiova vs København (Canal+ Live 11 FR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%2011%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TNT.Sports.8.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/tnt-sports-8-uk.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Twente vs Kairat (TNT Sports 8 UK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%208%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.Extra.4.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-extra-4-fhd-pl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Twente vs Kairat (Polsat Sport Extra 4 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%204%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Ziggo.Sport.2.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/netherlands/ziggo-sport-2-fhd-nl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Twente vs Kairat (Ziggo Sport 2 FHD NL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%202%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.Extra.4.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-extra-4-fhd-pl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Twente vs Kairat (Polsat Sport Extra 4 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%204%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Canal+.Live.10.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-10-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Twente vs Kairat (Canal+ Live 10 FR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%2010%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TNT.Sports.1.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/tnt-sports-1-fhd-uk.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Panathinaikos vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (TNT Sports 1 FHD UK)
@@ -93,6 +77,8 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%201%20FHD%20UK&co
 https://cdnlivetv.tv/api/v1/channels/player/?name=CBS%20Sports%20Network%20HD%20US&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Premier.Sports.1.Ireland.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Panathinaikos vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (Premier Sports 1 Ireland FHD UK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%201%20Ireland%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.2.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-2-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Panathinaikos vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Live 2 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%202%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.2.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/movistar-liga-de-campeones-2-fhd.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Panathinaikos vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (Movistar Liga de Campeones 2 FHD)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%202%20FHD&code=de&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Polsat.Sport.Premium.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-premium-2-fhd-pl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Panathinaikos vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (Polsat Sport Premium 2 FHD PL)
@@ -101,8 +87,6 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Premium%202%2
 https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%202%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Magenta.Sport.2.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/greece/magenta-sport-2-hd-gr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Panathinaikos vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (Magenta Sport 2 HD GR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%202%20HD%20GR&code=gr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Cytavision.Sports.3.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/cy/cytavision-sports-3-hd-cy.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Panathinaikos vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (Cytavision Sports 3 HD CY)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%203%20HD%20CY&code=cy&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Ziggo.Sport.5.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/netherlands/ziggo-sport-5-fhd-nl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Panathinaikos vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (Ziggo Sport 5 FHD NL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%205%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Digi.Sport.3.HD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/romania/digi-sport-3-hd-ro.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Panathinaikos vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (Digi Sport 3 HD RO)
@@ -113,14 +97,12 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%203%20FHD&code=r
 https://cdnlivetv.tv/api/v1/channels/player/?name=Ring%20HD%20BG&code=bg&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="VIP.beIN.SPORTS.3.FHD.KSA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Panathinaikos vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (VIP beIN SPORTS 3 FHD KSA)
 https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%203%20FHD%20KSA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Canal+.Live.2.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-2-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Panathinaikos vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Live 2 FR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%202%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TNT.Sports.2.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/tnt-sports-2-fhd-uk.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Paphos vs Hearts 󠁧󠁢󠁳󠁣󠁴󠁿 (TNT Sports 2 FHD UK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%202%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Magenta.Sport.6.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/greece/magenta-sport-6-hd-gr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Paphos vs Hearts 󠁧󠁢󠁳󠁣󠁴󠁿 (Magenta Sport 6 HD GR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%206%20HD%20GR&code=gr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Canal+.Live.9.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-9-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Paphos vs Hearts 󠁧󠁢󠁳󠁣󠁴󠁿 (Canal+ Live 9 FR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%209%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Magenta.Sport.6.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/greece/magenta-sport-6-hd-gr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Paphos vs Hearts 󠁧󠁢󠁳󠁣󠁴󠁿 (Magenta Sport 6 HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%206%20HD%20GR&code=gr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Canal+.Live.13.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-13-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Nordsjælland vs KuPS (Canal+ Live 13 FR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%2013%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TNT.Sports.7.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/tnt-sports-7-uk.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Monaco vs Lincoln Red Imps (TNT Sports 7 UK)
@@ -133,50 +115,48 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeon
 https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Magenta.Sport.9.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/greece/magenta-sport-9-hd-gr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Monaco vs Lincoln Red Imps (Magenta Sport 9 HD GR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%209%20HD%20GR&code=gr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Cytavision.Sports.7.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/cy/cytavision-sports-7-hd-cy.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Monaco vs Lincoln Red Imps (Cytavision Sports 7 HD CY)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%207%20HD%20CY&code=cy&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="VIP.beIN.SPORTS.2.FHD.KSA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Monaco vs Lincoln Red Imps (VIP beIN SPORTS 2 FHD KSA)
 https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%202%20FHD%20KSA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.10" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/movistar-liga-de-campeones-10.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Midtjylland vs Hajduk Split (Movistar Liga de Campeones 10)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%2010&code=de&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Canal+.Live.14.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-14-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Midtjylland vs Hajduk Split (Canal+ Live 14 FR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%2014%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.10" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/movistar-liga-de-campeones-10.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Midtjylland vs Hajduk Split (Movistar Liga de Campeones 10)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%2010&code=de&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TNT.Sports.6.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/tnt-sports-6-uk.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Lugano vs Sint-Truiden (TNT Sports 6 UK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%206%20UK&code=gb&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="SRF.Zwei.HD.CH" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Lugano vs Sint-Truiden (SRF Zwei HD CH)
 https://cdnlivetv.tv/api/v1/channels/player/?name=SRF%20Zwei%20HD%20CH&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.Extra.3.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-extra-3-fhd-pl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Lugano vs Sint-Truiden (Polsat Sport Extra 3 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%203%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Canal+.Live.12.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-12-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Lugano vs Sint-Truiden (Canal+ Live 12 FR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%2012%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.Extra.3.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-extra-3-fhd-pl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Lugano vs Sint-Truiden (Polsat Sport Extra 3 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%203%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.12" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/movistar-liga-de-campeones-12.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Lugano vs Sint-Truiden (Movistar Liga de Campeones 12)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%2012&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Magenta.Sport.8.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/greece/magenta-sport-8-hd-gr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Kauno Žalgiris vs Freiburg (Magenta Sport 8 HD GR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%208%20HD%20GR&code=gr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.8.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Kauno Žalgiris vs Freiburg (VIP beIN SPORTS 8 FHD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%208%20FHD&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="RTL.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/rtl-fhd-de.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Kauno Žalgiris vs Freiburg (RTL FHD DE)
 https://cdnlivetv.tv/api/v1/channels/player/?name=RTL%20FHD%20DE&code=de&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Canal+.Live.7.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-7-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Kauno Žalgiris vs Freiburg (Canal+ Live 7 FR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%207%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.6" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/movistar-liga-de-campeones-6.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Kauno Žalgiris vs Freiburg (Movistar Liga de Campeones 6)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%206&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Magenta.Sport.8.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/greece/magenta-sport-8-hd-gr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Kauno Žalgiris vs Freiburg (Magenta Sport 8 HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%208%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.8.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Kauno Žalgiris vs Freiburg (VIP beIN SPORTS 8 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%208%20FHD&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Canal+.Live.15.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-15-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Inter Club d'Escaldes vs AGF (Canal+ Live 15 FR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%2015%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Ziggo.Sport.6.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/netherlands/ziggo-sport-6-fhd-nl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Gent vs Brann (Ziggo Sport 6 FHD NL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%206%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.6.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-6-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Gent vs Brann (Canal+ Live 6 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%206%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Magenta.Sport.7.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/greece/magenta-sport-7-hd-gr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Gent vs Brann (Magenta Sport 7 HD GR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%207%20HD%20GR&code=gr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.11" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/movistar-liga-de-campeones-11.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Gent vs Brann (Movistar Liga de Campeones 11)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%2011&code=de&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Cytavision.Sports.4.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/cy/cytavision-sports-4-hd-cy.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Gent vs Brann (Cytavision Sports 4 HD CY)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%204%20HD%20CY&code=cy&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Ketnet.FHD.BE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/belgium/ketnet-fhd-be.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Gent vs Brann (Ketnet FHD BE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Ketnet%20FHD%20BE&code=be&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Canal+.Live.6.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-6-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Gent vs Brann (Canal+ Live 6 FR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%206%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="VIP.beIN.SPORTS.7.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Gent vs Brann (VIP beIN SPORTS 7 FHD)
 https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%207%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ketnet.FHD.BE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/belgium/ketnet-fhd-be.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Gent vs Brann (Ketnet FHD BE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ketnet%20FHD%20BE&code=be&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Max.Sport.3.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/bg/max-sport-3-fhd-bg.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - CSKA Sofia vs Thun (Max Sport 3 FHD BG)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%203%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Canal+.Live.16.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-16-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - CSKA Sofia vs Thun (Canal+ Live 16 FR)
@@ -185,6 +165,8 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%2016%20FR&code
 https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%209%20UK&code=gb&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TRT.1.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/turkey/trt-1-fhd-tr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Crvena Zvezda vs Trabzonspor (TRT 1 FHD TR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=TRT%201%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.5.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-5-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Crvena Zvezda vs Trabzonspor (Canal+ Live 5 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%205%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.8" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/movistar-liga-de-campeones-8.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Crvena Zvezda vs Trabzonspor (Movistar Liga de Campeones 8)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%208&code=de&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Magenta.Sport.5.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/greece/magenta-sport-5-hd-gr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Crvena Zvezda vs Trabzonspor (Magenta Sport 5 HD GR)
@@ -195,18 +177,16 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%204%20FHD%20PT&code=pt&us
 https://cdnlivetv.tv/api/v1/channels/player/?name=bTV%20Action%20HD%20BG&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="VIP.beIN.SPORTS.1.FHD.KSA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Crvena Zvezda vs Trabzonspor (VIP beIN SPORTS 1 FHD KSA)
 https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%201%20FHD%20KSA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Canal+.Live.5.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-5-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Crvena Zvezda vs Trabzonspor (Canal+ Live 5 FR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%205%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sport.TV.5.HD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/portugal/sport-tv-5-hd-pt.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Sporting Braga vs Egnatia Rrogozhinë (Sport TV 5 HD PT)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%205%20HD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.8.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-8-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Sporting Braga vs Egnatia Rrogozhinë (Canal+ Live 8 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%208%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Cytavision.Sports.5.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/cy/cytavision-sports-5-hd-cy.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Sporting Braga vs Egnatia Rrogozhinë (Cytavision Sports 5 HD CY)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%205%20HD%20CY&code=cy&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.9" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/movistar-liga-de-campeones-9.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Sporting Braga vs Egnatia Rrogozhinë (Movistar Liga de Campeones 9)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%209&code=de&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="VIP.beIN.SPORTS.6.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Sporting Braga vs Egnatia Rrogozhinë (VIP beIN SPORTS 6 FHD)
 https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%206%20FHD&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Canal+.Live.8.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-8-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Sporting Braga vs Egnatia Rrogozhinë (Canal+ Live 8 FR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%208%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Canal+.Live.17.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-17-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Borac Banja Luka vs Riga (Canal+ Live 17 FR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%2017%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TNT.Sports.5.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/tnt-sports-5-fhd-uk.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Atalanta vs Mjällby (TNT Sports 5 FHD UK)
@@ -217,8 +197,8 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%204%20FR&code=
 https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%203%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Polsat.Sport.Premium.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-premium-1-fhd-pl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Atalanta vs Mjällby (Polsat Sport Premium 1 FHD PL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Premium%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Ziggo.Sport.3.HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/netherlands/ziggo-sport-3-hd-nl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Atalanta vs Mjällby (Ziggo Sport 3 HD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%203%20HD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.3.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/netherlands/ziggo-sport-3-fhd-nl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Atalanta vs Mjällby (Ziggo Sport 3 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%203%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.4" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/movistar-liga-de-campeones-4.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Atalanta vs Mjällby (Movistar Liga de Campeones 4)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%204&code=de&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Cytavision.Sports.6.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/cy/cytavision-sports-6-hd-cy.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Atalanta vs Mjällby (Cytavision Sports 6 HD CY)
@@ -229,10 +209,12 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%204%20HD%20GR&
 https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%205%20FHD&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TNT.Sports.3.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/tnt-sports-3-fhd-uk.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Ajax vs Getafe (TNT Sports 3 FHD UK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%203%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/netherlands/ziggo-sport-fhd-nl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Ajax vs Getafe (Ziggo Sport FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/germany/movistar-liga-de-campeones-fhd.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Ajax vs Getafe (Movistar Liga de Campeones FHD)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%20FHD&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="DAZN.1.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/portugal/dazn-1-fhd-pt.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Ajax vs Getafe (DAZN 1 FHD PT)
-https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%201%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.3.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-3-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Ajax vs Getafe (Canal+ Live 3 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%203%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Polsat.Sport.Extra.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-extra-1-fhd-pl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Ajax vs Getafe (Polsat Sport Extra 1 FHD PL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Magenta.Sport.3.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/greece/magenta-sport-3-hd-gr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Ajax vs Getafe (Magenta Sport 3 HD GR)
@@ -245,10 +227,6 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%204%20FHD%20RO&c
 https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%204%20FHD&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sport.2.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/israel/sport-2-hd-il.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Ajax vs Getafe (Sport 2 HD IL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20HD%20IL&code=il&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Ziggo.Sport.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/netherlands/ziggo-sport-fhd-nl.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Ajax vs Getafe (Ziggo Sport FHD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Canal+.Live.3.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-live-3-fr.webp",[Soccer] 2026-12-17 20:00 - Europe - UEFA Conference League - Ajax vs Getafe (Canal+ Live 3 FR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%203%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Eleven.Sports.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/eleven-sports-2-fhd-pl.webp",[Soccer] 2026-12-17 20:00 - Spain - Copa del Rey - Granada vs Athletic Club (Eleven Sports 2 FHD PL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Eleven%20Sports%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Movistar.Plus+.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 20:00 - Spain - Copa del Rey - Real Ávila vs Real Madrid (Movistar Plus+ FHD)
@@ -285,12 +263,10 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=RTP%201%20HD%20PT&code=pt&user
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%202%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Fox.Deportes.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-17 21:00 - Guatemala Liga Nacional - CSD Xelajú MC vs CSD Municipal (Fox Deportes HD US)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Deportes%20HD%20US&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ERT.2.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/greece/ert-2-hd-gr.webp",[Basketball] 2026-12-17 15:00 - Greece Elite League - AE Psychikou vs AE Glafkos Esperos (ERT 2 HD GR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ERT%202%20HD%20GR&code=gr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="MatchTV.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/russia/matchtv-ru.webp",[Basketball] 2026-12-17 16:00 - VTB United League - Zenit Petersburg vs Lokomotiv Kuban (MatchTV RU)
-https://cdnlivetv.tv/api/v1/channels/player/?name=MatchTV%20RU&code=ru&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sport.5.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/israel/sport-5-hd-il.webp",[Basketball] 2026-12-17 18:00 - Euroleague - Hapoel Tel-Aviv vs Zalgiris Kaunas (Sport 5 HD IL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%205%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="M+.Baloncesto.3.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/spain/m-baloncesto-3-hd-es.webp",[Basketball] 2026-12-17 18:00 - Euroleague - Hapoel Tel-Aviv vs Zalgiris Kaunas (M+ Baloncesto 3 HD ES)
+https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%203%20HD%20ES&code=es&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="M+.Baloncesto.2.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/spain/m-baloncesto-2-hd-es.webp",[Basketball] 2026-12-17 19:00 - Euroleague - Fenerbahce vs Maccabi Tel Aviv (M+ Baloncesto 2 HD ES)
 https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%202%20HD%20ES&code=es&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sport.5+.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/israel/sport-5-hd-il.webp",[Basketball] 2026-12-17 19:00 - Euroleague - Fenerbahce vs Maccabi Tel Aviv (Sport 5+ HD IL)
@@ -315,12 +291,16 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%205%20Live%20HD%20IL&cod
 https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20FHD%20US&code=us&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="ACC.Network.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-states/acc-network-us.webp",[Basketball] 2026-12-17 23:00 - Women's College Basketball - Georgia Tech vs North Carolina (ACC Network US)
 https://cdnlivetv.tv/api/v1/channels/player/?name=ACC%20Network%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="M+.Baloncesto.3.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-22 20:00 - EuroCup Basketball - BC Roma SPQR vs Basquet Manresa (M+ Baloncesto 3 HD ES)
+https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%203%20HD%20ES&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="M+.Baloncesto.2.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-22 20:00 - EuroCup Basketball - BC Roma SPQR vs Basquet Manresa (M+ Baloncesto 2 HD ES)
 https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%202%20HD%20ES&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="M+.Baloncesto.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-22 20:00 - EuroCup Basketball - BC Roma SPQR vs Basquet Manresa (M+ Baloncesto HD ES)
 https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%20HD%20ES&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="M+.Baloncesto.2.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-29 19:30 - EuroCup Basketball - Basquet Manresa vs BC Balkan Botevgrad (M+ Baloncesto 2 HD ES)
 https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%202%20HD%20ES&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="M+.Baloncesto.3.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-30 17:00 - EuroCup Basketball - Rīgas Zeļļi vs CB San Pablo Burgos (M+ Baloncesto 3 HD ES)
+https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%203%20HD%20ES&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="M+.Baloncesto.2.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-30 17:00 - EuroCup Basketball - Rīgas Zeļļi vs CB San Pablo Burgos (M+ Baloncesto 2 HD ES)
 https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%202%20HD%20ES&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="M+.Baloncesto.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-30 17:00 - EuroCup Basketball - Rīgas Zeļļi vs CB San Pablo Burgos (M+ Baloncesto HD ES)
@@ -365,18 +345,6 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%20Fightpass%20HD%20BR&code
 https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%203%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sky.Sport.2.NZ" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/nz/sky-sport-2-nz.webp",[Cricket] 2026-12-17 22:00 - 1st Women's ODI - New Zealand W vs Bangladesh W (Sky Sport 2 NZ)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%202%20NZ&code=nz&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-2-fhd-pl.webp",[Volleyball] 2026-12-17 15:00 - Club World Championship - Ziraat Bankasi vs Sirjan (Polsat Sport 2 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.3.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-3-fhd-pl.webp",[Volleyball] 2026-12-17 16:00 - Club World Championship - Al Ahly vs Sada Cruzeiro (Polsat Sport 3 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%203%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-1-fhd-pl.webp",[Volleyball] 2026-12-17 16:00 - Champions League Women - Vakifbank W vs Opole W (Polsat Sport 1 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TRT.Spor.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/turkey/trt-spor-fhd-tr.webp",[Volleyball] 2026-12-17 16:00 - Champions League Women - Vakifbank W vs Opole W (TRT Spor FHD TR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TRT%20Spor%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.Extra.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-extra-2-fhd-pl.webp",[Volleyball] 2026-12-17 16:00 - Champions League Women - Vakifbank W vs Opole W (Polsat Sport Extra 2 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Max.Sport.2.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/bg/max-sport-2-fhd-bg.webp",[Volleyball] 2026-12-17 17:00 - Champions League Women - Eczacibasi W vs Scandicci W (Max Sport 2 FHD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%202%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-1-fhd-pl.webp",[Volleyball] 2026-12-17 18:30 - Club World Championship - Aluron Warta vs Volei Renata (Polsat Sport 1 FHD PL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="beIN.Sports.3.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/bein-sports-3-hd-fr.webp",[Volleyball] 2026-12-17 19:00 - Ligue A - Toulouse vs Poitiers (beIN Sports 3 HD FR)
@@ -397,5 +365,3 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Arena%20UK&code
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Action%20HD%20UK&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sky.Sports.Main.Event.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Darts] 2026-12-17 19:00 - Darts -  vs  (Sky Sports Main Event HD UK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20HD%20UK&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Fox.Sports.2.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-states/fox-sports-2-fhd-us.webp",[Horse Racing] 2026-12-17 17:00 - Horse Racing -  vs  (Fox Sports 2 FHD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Sports%202%20FHD%20US&code=us&user=cdnlivetv&plan=free
