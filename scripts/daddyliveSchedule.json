@@ -548,6 +548,10 @@
                     {
                         "channel_name": "SONY TEN 2",
                         "channel_id": "886"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201"
                     }
                 ]
             },
@@ -568,6 +572,10 @@
                     {
                         "channel_name": "CBC Sport Azerbaijan",
                         "channel_id": "1"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
                     }
                 ]
             },
@@ -578,6 +586,10 @@
                     {
                         "channel_name": "Thmanyah",
                         "channel_id": "2"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
                     },
                     {
                         "channel_name": "Sportklub 1 Croatia",
@@ -626,6 +638,10 @@
                     {
                         "channel_name": "Thmanyah",
                         "channel_id": "8"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204"
                     },
                     {
                         "channel_name": "Sport TV2 Portugal",
@@ -1873,6 +1889,106 @@
         "Snooker \ud83c\udfb1": [
             {
                 "time": "13:00",
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Jiang Jun \ud83c\udde8\ud83c\uddf3 vs Kyren Wilson \ud83c\udff4",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "186"
+                    }
+                ]
+            },
+            {
+                "time": "13:00",
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Jimmy Robertson \ud83c\udff4 vs Pang Junxu \ud83c\udde8\ud83c\uddf3",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "187"
+                    }
+                ]
+            },
+            {
+                "time": "15:00",
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Neil Robertson \ud83c\udde6\ud83c\uddfa vs Mark Williams \ud83c\udff4",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "188"
+                    }
+                ]
+            },
+            {
+                "time": "15:00",
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Tom Ford \ud83c\udff4 vs Zhou Yuelong \ud83c\udde8\ud83c\uddf3",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "189"
+                    }
+                ]
+            },
+            {
+                "time": "19:00",
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Zhao Xintong \ud83c\udde8\ud83c\uddf3 vs Si Jiahui \ud83c\udde8\ud83c\uddf3",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "190"
+                    }
+                ]
+            },
+            {
+                "time": "19:00",
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Zhang Anda \ud83c\udde8\ud83c\uddf3 vs Wu Yize \ud83c\udde8\ud83c\uddf3",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "191"
+                    }
+                ]
+            },
+            {
+                "time": "21:00",
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Barry Hawkins \ud83c\udff4 vs John Higgins \ud83c\udff4",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "192"
+                    }
+                ]
+            },
+            {
+                "time": "21:00",
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Lyu Haotian \ud83c\udde8\ud83c\uddf3 vs Mark Allen \ud83c\uddec\ud83c\udde7",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "193"
+                    }
+                ]
+            },
+            {
+                "time": "13:00",
+                "event": "\ud83c\udfb1 Snooker Scottish Open \u2013 Table 1",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1296"
+                    }
+                ]
+            },
+            {
+                "time": "13:00",
+                "event": "\ud83c\udfb1 Snooker Scottish Open \u2013 Table 2",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1297"
+                    }
+                ]
+            },
+            {
+                "time": "13:00",
                 "event": "\ud83c\udfb1 Scottish Open | Round 1",
                 "channels": [
                     {
@@ -3024,6 +3140,16 @@
         ],
         "Darts \ud83c\udfaf": [
             {
+                "time": "12:45",
+                "event": "\ud83c\udfaf PDC World Darts Championship",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1295"
+                    }
+                ]
+            },
+            {
                 "time": "12:30",
                 "event": "\ud83c\udfaf World Darts Championship \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
                 "channels": [
@@ -3210,7 +3336,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "07:43",
+                "time": "13:08",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3220,7 +3346,7 @@
                 ]
             },
             {
-                "time": "07:43",
+                "time": "13:08",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
