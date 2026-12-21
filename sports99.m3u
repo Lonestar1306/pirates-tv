@@ -1,3 +1,27 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/nzo66/TV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="CBS.Sports.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-20 23:00 - NCAAB - Colorado State vs Florida Atlantic (CBS Sports Network HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=CBS%20Sports%20Network%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.2.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/tnt-sports-2-hd-uk.webp",[Soccer] 2026-12-21 08:00 - Australia - A-League - Macarthur vs Central Coast Mariners (TNT Sports 2 HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%202%20HD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Magenta.Sport.HD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-21 17:00 - Germany Frauen-Bundesliga - Wolfsburg W vs Union Berlin W (Magenta Sport HD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%20HD%20DE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="FOX.Deportes.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-21 17:00 - Saudi Pro League - Al Ittihad vs Al Shabab (FOX Deportes US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=FOX%20Deportes%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.2.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/portugal/sport-tv-2-fhd-pt.webp",[Soccer] 2026-12-21 18:45 - Portugal - Primeira Liga - Rio Ave vs Benfica (Sport TV 2 FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%202%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Austria.1.FHD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/austria/sky-sport-austria-1-fhd-at.webp",[Soccer] 2026-12-21 20:00 - England - Premier League - Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 vs Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sport Austria 1 FHD AT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%201%20FHD%20AT&code=at&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Premier.Sports.1.Ireland.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-21 20:00 - Spain - La Liga - Athletic Club vs Real Betis (Premier Sports 1 Ireland HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%201%20Ireland%20HD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="CBS.2.(WCBS).New.York.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-states/cbs-2-wcbs-new-york-hd-us.webp",[NFL] 2026-12-20 21:25 - NFL - Los Angeles Rams vs Dallas Cowboys (CBS 2 (WCBS) New York HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=CBS%202%20(WCBS)%20New%20York%20HD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.2.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/portugal/sport-tv-2-fhd-pt.webp",[Basketball] 2026-12-20 21:00 - NBA - Phoenix Suns vs Memphis Grizzlies (Sport TV 2 FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%202%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ACC.Network.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-states/acc-network-us.webp",[Basketball] 2026-12-20 21:00 - NCAAB W - UTSA vs SMU (ACC Network US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ACC%20Network%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="MSG.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-states/msg-us.webp",[Basketball] 2026-12-21 00:00 - NBA - New York Knicks vs Cleveland Cavaliers (MSG US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=MSG%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ACC.Network.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-states/acc-network-us.webp",[Basketball] 2026-12-21 21:00 - Women's College Basketball - Norfolk State vs North Carolina (ACC Network US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ACC%20Network%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.3.SD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/bein-sports-3-sd-fr.webp",[Hockey] 2026-12-21 19:00 - NHL - Washington Capitals vs Toronto Maple Leafs (beIN Sports 3 SD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%203%20SD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Willow.Cricket.Extra.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-states/willow-cricket-extra-us.webp",[Cricket] 2026-12-21 08:15 - Big Bash League - Melbourne Stars vs Brisbane Heat (Willow Cricket Extra US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20Extra%20US&code=us&user=cdnlivetv&plan=free
