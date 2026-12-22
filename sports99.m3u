@@ -1,7 +1,39 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/nzo66/TV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Digi.Sport.4.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/romania/digi-sport-4-fhd-ro.webp",[Soccer] 2026-12-21 20:00 - Spain - La Liga - Athletic Club vs Real Betis (Digi Sport 4 FHD RO)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%204%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="M+.Baloncesto.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-22 20:00 - EuroCup Basketball - BC Roma SPQR vs Basquet Manresa (M+ Baloncesto HD ES)
-https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%20HD%20ES&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="M+.Baloncesto.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-30 17:00 - EuroCup Basketball - Rīgas Zeļļi vs CB San Pablo Burgos (M+ Baloncesto HD ES)
-https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%20HD%20ES&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="CBS.Sports.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (CBS Sports Network HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=CBS%20Sports%20Network%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Match.Football.1.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/russia/match-football-1-ru.webp",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Match Football 1 RU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Match%20Football%201%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Viaplay.Sports.1.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/viaplay-sports-1-hd-uk.webp",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Viaplay Sports 1 HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Viaplay%20Sports%201%20HD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/brazil/espn-hd-br.webp",[Soccer] 2026-12-22 20:45 - Portugal - Primeira Liga - Sporting CP vs Estoril (ESPN HD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20HD%20BR&code=br&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="CBS.Sports.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-21 23:30 - NCAAB - Utah State vs George Washington (CBS Sports Network HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=CBS%20Sports%20Network%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="USA.Fox.Sports.1" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-states/usa-fox-sports-1.webp",[Basketball] 2026-12-22 01:30 - NCAAB - Creighton vs Xavier (USA Fox Sports 1)
+https://cdnlivetv.tv/api/v1/channels/player/?name=USA%20Fox%20Sports%201&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/bg/diema-sport-3-hd-bg.webp",[Basketball] 2026-12-22 03:30 - NBA - Dallas Mavericks vs Golden State Warriors (Diema sport 3 HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.Max.4.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/bein-sports-max-4-hd-fr.webp",[Basketball] 2026-12-22 17:00 - Euroleague - Besiktas vs Fenerbahce (beIN Sports Max 4 HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%204%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Deportes.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/spain/movistar-deportes-hd.webp",[Basketball] 2026-12-22 19:45 - Spain - Liga Femenina - Valencia W vs Jairis W (Movistar Deportes HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Deportes%20HD&code=es&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.2.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-states/espn-2-us.webp",[Basketball] 2026-12-22 23:00 - NCAAB - Indiana State vs Kansas (ESPN 2 US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="USA.Fox.Sports.1" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-states/usa-fox-sports-1.webp",[Basketball] 2026-12-22 23:30 - NCAAB - Providence vs Villanova (USA Fox Sports 1)
+https://cdnlivetv.tv/api/v1/channels/player/?name=USA%20Fox%20Sports%201&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.Max.4.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/bein-sports-max-4-hd-fr.webp",[Hockey] 2026-12-22 00:00 - NHL - Montreal Canadiens vs Columbus Blue Jackets (beIN Sports Max 4 HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%204%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Viaplay.Sports.1.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/viaplay-sports-1-hd-uk.webp",[Hockey] 2026-12-22 02:30 - NHL - Vegas Golden Knights vs Anaheim Ducks (Viaplay Sports 1 HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Viaplay%20Sports%201%20HD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ORF.Sport+.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Hockey] 2026-12-22 18:15 - Austria ICE Hockey League - HC Innsbruck vs Ferencvaros-Esmtk (ORF Sport+ AT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ORF%20Sport%2B%20AT&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.2.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-states/espn-2-us.webp",[Golf] 2026-12-22 01:00 - Golf -  vs  (ESPN 2 US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Cricket.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/sky-sports-cricket-uk.webp",[Cricket] 2026-12-22 09:15 - Big Bash League - Sydney Sixers vs Melbourne Renegades (Sky Sports Cricket UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Cricket%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Cricket.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/sky-sports-cricket-uk.webp",[Cricket] 2026-12-22 12:00 - ODI - South Africa W vs India W (Sky Sports Cricket UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Cricket%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.1.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/bg/max-sport-1-hd-bg.webp",[Volleyball] 2026-12-22 19:30 - PlusLiga - Chks Chelm vs MKS Slepsk Suwalki (Max Sport 1 HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%201%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Sport.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/canal-sport-2-fhd-pl.webp",[Darts] 2026-12-22 19:00 - Darts -  vs  (Canal+ Sport 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
