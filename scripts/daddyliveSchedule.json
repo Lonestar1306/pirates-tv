@@ -2,7 +2,7 @@
     "Friday 25th Dec 2026 - Schedule Time UK GMT": {
         "Merry Christmas \ud83c\udf84\ud83c\udf85": [
             {
-                "time": "08:41",
+                "time": "15:13",
                 "event": "\ud83e\udd8c\u26c4 Best Christmas Movies & TV Specials",
                 "channels": [
                     {
@@ -400,12 +400,46 @@
                 ]
             },
             {
+                "time": "15:00",
+                "event": "\u26bd Iraq \ud83c\uddee\ud83c\uddf6 - Iraq Stars League \u2013 Al Minaa SC \ud83c\uddee\ud83c\uddf6 vs Al Golan \ud83c\uddee\ud83c\uddf6",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201"
+                    }
+                ]
+            },
+            {
+                "time": "15:00",
+                "event": "\u26bd Bahrain \ud83c\udde7\ud83c\udded - Bahraini Premier League \u2013 Manama Club \ud83c\udde7\ud83c\udded vs Al-Najma SC \ud83c\udde7\ud83c\udded",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
+                    }
+                ]
+            },
+            {
+                "time": "15:00",
+                "event": "\u26bd Bahrain \ud83c\udde7\ud83c\udded - Bahraini Premier League \u2013 Al Ittifaq \ud83c\udde7\ud83c\udded vs A'Ali Club \ud83c\udde7\ud83c\udded",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
+                    }
+                ]
+            },
+            {
                 "time": "15:35",
                 "event": "\u26bd UAE Pro League : Shabab Al Ahli \ud83c\udde6\ud83c\uddea vs Al Wahda \ud83c\udde6\ud83c\uddea",
                 "channels": [
                     {
                         "channel_name": "Abu Dhabi Sports 1",
                         "channel_id": "600"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204"
                     }
                 ]
             },
@@ -416,6 +450,10 @@
                     {
                         "channel_name": "TV 6 Algeria",
                         "channel_id": "8"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207"
                     }
                 ]
             },
@@ -426,6 +464,10 @@
                     {
                         "channel_name": "Arryadia",
                         "channel_id": "2"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205"
                     }
                 ]
             }
@@ -648,6 +690,10 @@
                     {
                         "channel_name": "TSN3",
                         "channel_id": "113"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1208"
                     }
                 ]
             },
@@ -828,6 +874,10 @@
                     {
                         "channel_name": "ESPN USA",
                         "channel_id": "44"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206"
                     },
                     {
                         "channel_name": "ABC USA",
