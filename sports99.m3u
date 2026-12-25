@@ -1,17 +1,13 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/nzo66/TV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="UFC.Fight.Pass.24/7.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-25 12:00 - ACA 211 - Tumenov vs Vartanyan (UFC Fight Pass 24/7 FHD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%20Fight%20Pass%2024%2F7%20FHD%20US&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="UFC.24/7.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-25 12:00 - ACA 211 - Tumenov vs Vartanyan (UFC 24/7 HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%2024%2F7%20HD%20US&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="UFC.Channel.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-25 12:00 - ACA 211 - Tumenov vs Vartanyan (UFC Channel US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%20Channel%20US&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="UFC.1.(Solo.Eventos)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-25 12:00 - ACA 211 - Tumenov vs Vartanyan (UFC 1 (Solo Eventos))
-https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%201%20(Solo%20Eventos)&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="UFC.2" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-25 12:00 - ACA 211 - Tumenov vs Vartanyan (UFC 2)
-https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%202&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="UFC.3.(Solo.Eventos)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-25 12:00 - ACA 211 - Tumenov vs Vartanyan (UFC 3 (Solo Eventos))
-https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%203%20(Solo%20Eventos)&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="UFC.Fightpass.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-25 12:00 - ACA 211 - Tumenov vs Vartanyan (UFC Fightpass HD BR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%20Fightpass%20HD%20BR&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="FloCricket.14.|.2026.New.Zealand.vs.Australia.-.Cricketⓧ.|.Sat.Dec.26.2026.6:30PM.ET" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Cricket] 2026-12-25 23:30 - 3rd Test | Day 1 - Australia vs New Zealand (FloCricket 14 | 2026 New Zealand vs Australia - Cricketⓧ | Sat Dec 26 2026 6:30PM ET)
-https://cdnlivetv.tv/api/v1/channels/player/?name=FloCricket%2014%20%7C%202026%20New%20Zealand%20vs%20Australia%20-%20Cricket%E2%93%A7%20%7C%20Sat%20Dec%2026%202026%206%3A30PM%20ET&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.1.SD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/bein-sports-1-sd-fr.webp",[Basketball] 2026-12-25 17:00 - NBA - San Antonio Spurs vs New York Knicks (beIN Sports 1 SD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%201%20SD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.8.HEVC°" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-25 17:00 - NBA - San Antonio Spurs vs New York Knicks (beIN SPORTS 8 HEVC°)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%208%20HEVC%C2%B0&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.1.SD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/bein-sports-1-sd-fr.webp",[Basketball] 2026-12-25 19:30 - NBA - Miami Heat vs Boston Celtics (beIN Sports 1 SD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%201%20SD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.8.HEVC°" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-25 19:30 - NBA - Miami Heat vs Boston Celtics (beIN SPORTS 8 HEVC°)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%208%20HEVC%C2%B0&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.1.SD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/bein-sports-1-sd-fr.webp",[Basketball] 2026-12-25 22:00 - NBA - Philadelphia 76ers vs Los Angeles Lakers (beIN Sports 1 SD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%201%20SD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.8.HEVC°" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Basketball] 2026-12-25 22:00 - NBA - Philadelphia 76ers vs Los Angeles Lakers (beIN SPORTS 8 HEVC°)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%208%20HEVC%C2%B0&code=&user=cdnlivetv&plan=free
