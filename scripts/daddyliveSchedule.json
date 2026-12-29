@@ -3384,7 +3384,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "00:29",
+                "time": "02:05",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3394,7 +3394,7 @@
                 ]
             },
             {
-                "time": "00:29",
+                "time": "02:05",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -4648,6 +4648,16 @@
                         "channel_id": "177"
                     }
                 ]
+            },
+            {
+                "time": "20:00",
+                "event": "\u26bd England - League One : Reading \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f vs Peterborough United \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
+                "channels": [
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "190"
+                    }
+                ]
             }
         ],
         "England - League Two \u26bd": [
@@ -4768,16 +4778,6 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "189"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\u26bd England - League One : Reading \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f vs Peterborough United \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
-                "channels": [
-                    {
-                        "channel_name": "Sky Sports+",
-                        "channel_id": "190"
                     }
                 ]
             }
